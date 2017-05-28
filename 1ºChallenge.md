@@ -1,1 +1,0 @@
-* [1ºChallenge] (C:\Users\PsychoSnake\Documents\Informatica\ReThink\reThink 1ºChallenge.pdf)
